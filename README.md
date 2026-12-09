@@ -4,7 +4,7 @@
 Click on the banner above or [this link](https://andriiavr.github.io/) to see my web portfolio
 
 <div align="center">
-    <a href="www.linkedin.com/in/andriiavr">
+    <a href="https://www.linkedin.com/in/andriiavr">
         <img src="./assets/linkedin.svg" width="44" height="44" alt="LinkedIn">
     </a>
     <a href="https://t.me/AndrKlch">
